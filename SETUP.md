@@ -75,4 +75,5 @@ Download each model and place it in the corresponding folder under your ComfyUI 
 1. In ComfyUI, find the **Load Audio** node and upload your `.mp3` file
 2. Find the **Input Image** node and upload your avatar image
 3. Set **Max Frames** to: `25 × (audio length in seconds)` — the video is generated at 25fps
-4. Click **Run** and wait for your AI avatar video to be generated
+4. Find the **WanVideo TextEncode Cached** node and update the prompt if required.
+5. Click **Run** and wait for your AI avatar video to be generated
