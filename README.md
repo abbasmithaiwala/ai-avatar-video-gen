@@ -2,7 +2,7 @@
 
 Generate **unlimited** high-quality AI avatar videos from a single image and audio file using **WAN 2.1** and **InfiniteTalk** inside ComfyUI — for free, with results that rival or beat **HeyGen** and **Kling**, no $50–$100/month subscription required.
 
-https://github.com/user-attachments/assets/dc28e226-217c-4cf6-8733-34f00ab4c0c8
+https://github.com/user-attachments/assets/253db8c8-6d1d-4c15-88be-822831097749
 
 
 ## Overview
