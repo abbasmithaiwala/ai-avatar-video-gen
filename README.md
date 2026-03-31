@@ -2,6 +2,10 @@
 
 Generate **unlimited** high-quality AI avatar videos from a single image and audio file using **WAN 2.1** and **InfiniteTalk** inside ComfyUI — for free, with results that rival or beat **HeyGen** and **Kling**, no $50–$100/month subscription required.
 
+https://github.com/user-attachments/assets/demo-vid.mp4
+
+> **Note:** If the video above doesn't render, see [demo-vid.mp4](demo-vid.mp4)
+
 ## Overview
 
 This repo contains everything you need to run the pipeline:
@@ -31,6 +35,8 @@ bash download-models.bash
 ### 2. Load the Workflow
 
 Open ComfyUI, drag and drop [avatar-video-gen.json](avatar-video-gen.json) onto the canvas, then go to **Manager → Install Missing Custom Nodes**.
+
+![ComfyUI Workflow](ComfyUI.png)
 
 ### 3. Prepare Inputs
 
